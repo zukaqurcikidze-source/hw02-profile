@@ -18,7 +18,6 @@ let petName = "ზურბაზანი"
 lecturesCompleted = lecturesCompleted + 1;
 
 // ბარათი template literal-ებით
-console.log(`===== PROFILE CARD =====`);
 console.log(`Name: ${fullName}`);
 console.log(`City: ${city}`);
 console.log(`Age: ${age}`);
